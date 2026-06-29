@@ -1,0 +1,93 @@
+[INFO] Starting Naukri Auto Applier Bot...
+Traceback (most recent call last):
+  File "C:\Users\harsh\.gemini\antigravity\scratch\high-end-auto-applier\backend\naukri_bot\runNaukriBot.py", line 104, in main
+    success = applier.apply(details['link'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\.gemini\antigravity\scratch\high-end-auto-applier\backend\naukri_bot\modules\naukri_applier.py", line 69, in apply
+    self.driver.close()
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python311\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 565, in close
+    self.execute(Command.CLOSE)
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python311\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 446, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python311\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.168)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff706087de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff706087e50+14900]
+	chromedriver!(No symbol) [0x7ff705ded5ad]
+	chromedriver!(No symbol) [0x7ff705dc40f2]
+	chromedriver!(No symbol) [0x7ff705e76f56]
+	chromedriver!(No symbol) [0x7ff705e81121]
+	chromedriver!(No symbol) [0x7ff705e39df8]
+	chromedriver!(No symbol) [0x7ff705e3ace3]
+	chromedriver!GetHandleVerifier [0x7ff70639cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff706397375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff7063bbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff7060a6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff7060aecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff706091bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff706091d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff7060760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ffc7891e957+17]
+	ntdll!RtlUserThreadStart [0x7ffc7a2e427c+2c]
+
+============================================================
+  Naukri Auto Applier Bot  -  Starting up...
+============================================================
+  Keywords : ['python', 'Java', 'C', 'HTML', 'CSS', 'PHP', 'MySQL', 'Kali Linux', 'Nmap', 'Wireshark', 'Burp Suite', 'Metasploit', 'SQLmap', 'Vulnerability assessment', 'SQL Injection', 'Network packet analysis', 'Penetration testing', 'VMware', 'Linux', 'Problem Solving', 'Team Collaboration', 'Collaborative Leadership', 'Communication', 'Time Optimization']
+  Location : Hyderabad
+  Experience: 0
+  Headless : False
+  Daily Limit: 50
+============================================================
+[INFO] Starting Chrome Browser... (first run may take 1-2 min to download ChromeDriver)
+[INFO] Headless mode: False
+[INFO] Chrome Browser started successfully!
+
+[STEP 1] Opening Naukri login page...
+[INFO] Waiting 15 seconds for login. If using Chrome profile, login should be automatic.
+[WARN] Still on login page. Attempting credential login...
+[INFO] Login submitted. Waiting 10 seconds...
+
+[STEP 2] Searching for jobs: ['python', 'Java', 'C', 'HTML', 'CSS', 'PHP', 'MySQL', 'Kali Linux', 'Nmap', 'Wireshark', 'Burp Suite', 'Metasploit', 'SQLmap', 'Vulnerability assessment', 'SQL Injection', 'Network packet analysis', 'Penetration testing', 'VMware', 'Linux', 'Problem Solving', 'Team Collaboration', 'Collaborative Leadership', 'Communication', 'Time Optimization'] in Hyderabad...
+[SCRAPER] Navigating to: https://www.naukri.com/python-jobs-in-hyderabad?experience=0&jobAge=1
+[SCRAPER] Found 20 job cards with selector 'div.srp-jobtuple-wrapper'
+
+[STEP 3] Found 20 jobs on this page.
+
+[1/20] Applying to: Hiring Freshers at Access Healthcare
+[APPLIER] Clicked Apply for: https://www.naukri.com/job-listings-hiring-freshers-access-healthcare-hyderabad-0-to-1-years-130526022612
+   [OK] Applied successfully. Total: 1/50
+
+[2/20] Applying to: Hurry Up! Immediate Openings in Top MNCs For IT & Non-IT Roles at HCSIPL
+[APPLIER] Error applying to https://www.naukri.com/job-listings-hurry-up-immediate-openings-in-top-mncs-for-it-non-it-roles-hindustan-consulting-services-india-hyderabad-bengaluru-0-to-0-years-230426001069: 'NoneType' object has no attribute 'is_displayed'
+
+[ERROR] Main loop error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.168)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff706087de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff706087e50+14900]
+	chromedriver!(No symbol) [0x7ff705ded5ad]
+	chromedriver!(No symbol) [0x7ff705dc40f2]
+	chromedriver!(No symbol) [0x7ff705e76f56]
+	chromedriver!(No symbol) [0x7ff705e81121]
+	chromedriver!(No symbol) [0x7ff705e39df8]
+	chromedriver!(No symbol) [0x7ff705e3ace3]
+	chromedriver!GetHandleVerifier [0x7ff70639cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff706397375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff7063bbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff7060a6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff7060aecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff706091bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff706091d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff7060760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ffc7891e957+17]
+	ntdll!RtlUserThreadStart [0x7ffc7a2e427c+2c]
+
+[INFO] Browser closed.
+
+[INFO] Bot completed execution. Return code: 0
